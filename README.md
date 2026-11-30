@@ -32,10 +32,10 @@ I participate as a speaker and organizer at several top events in Italy, I'm a C
 
 <!-- BLOG-POSTS:START -->
 - [GitHub Enterprise &amp; AI Day 2027 - Milano](https://www.aspitalia.com/eventi/102/GitHub-Enterprise-Day-2027-Milano.aspx)
+- [Impostare budget limits per l&#39;utilizzo di GitHub Copilot](https://www.dopsitalia.com/script/178/Impostare-Budget-Limits-Utilizzo-GitHub-Copilot.aspx)
 - [Dal codice alla produzione con GitHub Copilot](https://media.aspitalia.com/events/netconf26-Codice-Produzione-GitHub-Copilot.media)
 - [GitHub Copilot e .NET: progettare un repository per lo sviluppo agentico](https://media.aspitalia.com/events/netconf26-GitHub-Copilot-.NET-Progettare-Repository-Sviluppo-Agentico.media)
 - [Configurare la geo-ridondanza in Azure App Service](https://www.cloudnativeitalia.com/script/346/Configurare-Georidondanza-Azure-App-Service.aspx)
-- [Introduzione a GitHub Copilot Evals](https://www.dopsitalia.com/script/177/Introduzione-GitHub-Copilot-Evals.aspx)
 <!-- BLOG-POSTS:END -->
 
 ▶ [more blog posts...][blog]
